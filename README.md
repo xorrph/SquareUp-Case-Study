@@ -1,8 +1,8 @@
-# SquareUp
+# Square Up
 
 ### Multiplayer Board Game (Unity, C#)
 
-SquareUp is a territory-control board game for mobile, built in Unity and C# by a team of four. It's in alpha with 25+ external testers, and I'm getting it ready for a Google Play launch.
+Square Up is a territory-control board game for mobile, built in Unity and C# by a team of four. It's in alpha with 25+ external testers, and I'm getting it ready for a Google Play launch.
 
 I'm the founder and lead developer. I set the product vision and the core architecture, and I run the team's work in Notion. I built the rules system, the multiplayer modes, the onboarding and the C# game logic, and I did the ASP.NET back-end integration and the CI test pipeline.
 
@@ -14,7 +14,7 @@ I'm the founder and lead developer. I set the product vision and the core archit
 
 ## The idea
 
-SquareUp started as Splatoon crossed with a chessboard and Tetris pieces. You place pieces on a grid, fight for territory, and score from what you hold at the end.
+Square Up started as Splatoon crossed with a chessboard and Tetris pieces. You place pieces on a grid, fight for territory, and score from what you hold at the end.
 
 ## Scoring
 
@@ -40,7 +40,7 @@ The tutorial runs on first load and can be reopened at any time. Players who ski
 
 ## Multiplayer
 
-SquareUp has local split-screen for two players on one device, bot play, and friend room codes for online games. There's no public matchmaking yet.
+Square Up has local split-screen for two players on one device, bot play, and friend room codes for online games. There's no public matchmaking yet.
 
 ## Engineering
 
